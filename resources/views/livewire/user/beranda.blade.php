@@ -4,10 +4,10 @@
     </div>
 
     <div class="flex gap-5">
-        <div class="hidden lg:block w-72 xl:w-80">
+        <div class="hidden lg:block w-62 fixed">
             <livewire:sidebar />
         </div>
-        <div class="mt-5 w-full">
+        <div class="mt-5 w-full lg:ml-70">
             <div>
                 <h1 class="text-3xl font-semibold">Hi, I'm Aidiel Putra Perdana.</h1>
                 <p class="mt-3 text-xl">Fullstack Web Developer</p>
